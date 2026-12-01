@@ -1,0 +1,14 @@
+# Tested on Windows 11 with Python 3.12.10. Optional modules are separate.
+fastapi==0.165.0
+uvicorn==0.55.0
+httpx==0.29.0
+pydantic==2.14.4
+langgraph==1.2.25
+rdkit==2026.9.3
+numpy==2.5.5
+pandas==3.1.0
+scikit-learn==1.9.1
+joblib==1.6.0
+scipy==1.18.1
+matplotlib==3.11.2
+pytest==9.2.0

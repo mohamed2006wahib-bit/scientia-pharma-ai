@@ -1,0 +1,3 @@
+# Ligand preparation only; Vina executable is downloaded separately.
+meeko==0.8.0
+gemmi==0.7.5

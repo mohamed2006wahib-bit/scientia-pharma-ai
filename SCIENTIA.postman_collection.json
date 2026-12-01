@@ -1,0 +1,256 @@
+{
+  "info": {
+    "name": "SCIENTIA AI v1.0.0-rc1",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8001"
+    },
+    {
+      "key": "research_id",
+      "value": "set-from-POST-research"
+    },
+    {
+      "key": "review_token",
+      "value": "configure-locally"
+    }
+  ],
+  "item": [
+    {
+      "name": "GET /health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/health"
+      }
+    },
+    {
+      "name": "GET /api/v1/capabilities",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/capabilities"
+      }
+    },
+    {
+      "name": "GET /api/v1/virtual-lab/capabilities",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/virtual-lab/capabilities"
+      }
+    },
+    {
+      "name": "POST /api/v1/virtual-lab/evaluate",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/v1/virtual-lab/evaluate",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"target_id\": \"CHEMBL220\",\n  \"smiles\": \"CCO\",\n  \"run_admet\": false,\n  \"run_docking\": false\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "POST /api/v1/research",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/v1/research",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"disease\": \"Alzheimer's disease\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /api/v1/research-history",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/research-history"
+      }
+    },
+    {
+      "name": "POST /api/v1/research-plan",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/v1/research-plan",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"disease\": \"Alzheimer's disease\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /api/v1/research/{research_id}/status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/research/{{research_id}}/status"
+      }
+    },
+    {
+      "name": "GET /api/v1/research/{research_id}",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/research/{{research_id}}"
+      }
+    },
+    {
+      "name": "GET /api/v1/research/{research_id}/plan",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/research/{{research_id}}/plan"
+      }
+    },
+    {
+      "name": "GET /api/v1/research/{research_id}/execution-history",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/research/{{research_id}}/execution-history"
+      }
+    },
+    {
+      "name": "GET /api/v1/research/{research_id}/memory",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/research/{{research_id}}/memory"
+      }
+    },
+    {
+      "name": "GET /api/v1/research/{research_id}/review",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/research/{{research_id}}/review"
+      }
+    },
+    {
+      "name": "POST /api/v1/research/{research_id}/review",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Review-Token",
+            "value": "{{review_token}}"
+          }
+        ],
+        "url": "{{base_url}}/api/v1/research/{{research_id}}/review",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"decision\": \"needs_revision\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "GET /api/v1/research/{research_id}/results",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/research/{{research_id}}/results"
+      }
+    },
+    {
+      "name": "GET /api/v1/research/{research_id}/hypotheses",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/research/{{research_id}}/hypotheses"
+      }
+    },
+    {
+      "name": "GET /api/v1/research/{research_id}/candidates",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/research/{{research_id}}/candidates"
+      }
+    },
+    {
+      "name": "GET /api/v1/models",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/models"
+      }
+    },
+    {
+      "name": "GET /api/v1/models/{model_id}/metrics",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/api/v1/models/CHEMBL220_v2/metrics"
+      }
+    },
+    {
+      "name": "POST /api/v1/screening",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/api/v1/screening",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"target_id\": \"CHEMBL220\",\n  \"model_version\": \"v2\",\n  \"smiles\": [\n    \"CCO\"\n  ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

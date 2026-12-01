@@ -1,0 +1,74 @@
+[
+  {
+    "scenario": "alzheimers",
+    "research_id": "3834657f-38eb-49ca-8c34-90ca92c2b5fd",
+    "status": "completed",
+    "papers": 20,
+    "targets": 3,
+    "open_targets": 5,
+    "candidates": 107,
+    "revisions": 1,
+    "events": 17,
+    "review": "pending",
+    "module_execution": {
+      "qsar": "completed",
+      "molecular_properties": "completed",
+      "scientific_reliability": "completed",
+      "admet_pretrained": "completed",
+      "docking": "completed",
+      "molecular_intelligence": "completed",
+      "chemical_similarity": "completed",
+      "multi_model_evaluation": "completed"
+    },
+    "runtime_seconds": 24.66,
+    "peak_working_set_mb": 246.68
+  },
+  {
+    "scenario": "parkinsons",
+    "research_id": "d4f35a45-fa31-4e53-851b-00051f726ed3",
+    "status": "partially_completed",
+    "papers": 20,
+    "targets": 4,
+    "open_targets": 5,
+    "candidates": 0,
+    "revisions": 0,
+    "events": 14,
+    "review": "pending",
+    "module_execution": {
+      "qsar": "unsupported",
+      "molecular_properties": "skipped",
+      "scientific_reliability": "skipped",
+      "admet_pretrained": "unsupported",
+      "docking": "unsupported",
+      "molecular_intelligence": "skipped",
+      "chemical_similarity": "skipped",
+      "multi_model_evaluation": "skipped"
+    },
+    "runtime_seconds": 0.27,
+    "peak_working_set_mb": 246.68
+  },
+  {
+    "scenario": "type2_diabetes",
+    "research_id": "088be92b-b820-4e1f-800d-0627af3650e9",
+    "status": "partially_completed",
+    "papers": 20,
+    "targets": 2,
+    "open_targets": 5,
+    "candidates": 0,
+    "revisions": 0,
+    "events": 14,
+    "review": "pending",
+    "module_execution": {
+      "qsar": "unsupported",
+      "molecular_properties": "skipped",
+      "scientific_reliability": "skipped",
+      "admet_pretrained": "unsupported",
+      "docking": "unsupported",
+      "molecular_intelligence": "skipped",
+      "chemical_similarity": "skipped",
+      "multi_model_evaluation": "skipped"
+    },
+    "runtime_seconds": 0.22,
+    "peak_working_set_mb": 246.68
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {"chembl_target_id": "CHEMBL220", "aliases": ["acetylcholinesterase", "AChE", "ACHE"]},
+  {"chembl_target_id": "CHEMBL1914", "aliases": ["butyrylcholinesterase", "BChE", "BCHE"]},
+  {"chembl_target_id": "CHEMBL4822", "aliases": ["beta-secretase 1", "BACE1"]},
+  {"chembl_target_id": "CHEMBL2039", "aliases": ["monoamine oxidase B", "MAO-B", "MAOB"]},
+  {"chembl_target_id": "CHEMBL1075104", "aliases": ["leucine-rich repeat kinase 2", "LRRK2"]},
+  {"chembl_target_id": "CHEMBL284", "aliases": ["dipeptidyl peptidase 4", "DPP-4", "DPP4"]},
+  {"chembl_target_id": "CHEMBL1784", "aliases": ["glucagon-like peptide 1 receptor", "GLP-1 receptor", "GLP1R"]}
+]

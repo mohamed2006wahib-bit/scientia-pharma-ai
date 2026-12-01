@@ -1,0 +1,135 @@
+{
+  "excerpt_notice": "Actual result excerpt; abstracts omitted because PubMed record text may be copyrighted; this is not the complete response schema",
+  "schema_version": "1.0",
+  "research_id": "3834657f-38eb-49ca-8c34-90ca92c2b5fd",
+  "disease": "Alzheimer's disease",
+  "status": "completed",
+  "research_summary": "Retrieved 20 PubMed abstracts, identified 3 verified human target records, and returned 107 computational screening entries.",
+  "evidence_identifiers": [
+    {
+      "pmid": "43117225",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117225/"
+    },
+    {
+      "pmid": "43116540",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116540/"
+    },
+    {
+      "pmid": "43116447",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116447/"
+    },
+    {
+      "pmid": "43116439",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116439/"
+    },
+    {
+      "pmid": "43116437",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43116437/"
+    }
+  ],
+  "target_ids": [
+    "CHEMBL220",
+    "CHEMBL4822",
+    "CHEMBL2039"
+  ],
+  "hypothesis_statuses": [
+    {
+      "target_id": "CHEMBL220",
+      "status": "computationally_evaluated",
+      "supporting_pmids": [
+        "43111064",
+        "43110752"
+      ]
+    },
+    {
+      "target_id": "CHEMBL4822",
+      "status": "evidence_supported",
+      "supporting_pmids": [
+        "43111064"
+      ]
+    },
+    {
+      "target_id": "CHEMBL2039",
+      "status": "evidence_supported",
+      "supporting_pmids": [
+        "43111064"
+      ]
+    }
+  ],
+  "candidate_example": {
+    "candidate_id": "CHEMBL352500",
+    "target_id": "CHEMBL220",
+    "experimental_pic50": 8.346787486224656,
+    "predicted_pic50": 8.065596024723446,
+    "prediction_units": "pIC50",
+    "applicability_domain": "within_similarity_threshold",
+    "prediction_source_type": "ml_prediction",
+    "dataset_membership": "training",
+    "model_version": "CHEMBL220-v2-1affe215032b-morgan_descriptors-extra_trees",
+    "dataset_version": "CHEMBL220-IC50-direct-1affe215032b",
+    "prediction_uncertainty": {
+      "method": "three_fold_group_cv_90th_percentile_absolute_residual",
+      "half_width_pic50": 1.5105999590968642,
+      "lower_pic50": 6.5549960656265815,
+      "upper_pic50": 9.576195983820309,
+      "heldout_coverage": 0.9046563192904656,
+      "calibrated_probability": null
+    },
+    "reliability_warnings": [
+      "Compound is in model training data; prediction is not prospective validation"
+    ]
+  },
+  "optimization_inputs_example": {
+    "schema_version": "1.0",
+    "target_id": "CHEMBL220",
+    "model_version": "CHEMBL220-v2-1affe215032b-morgan_descriptors-extra_trees",
+    "dataset_version": "CHEMBL220-IC50-direct-1affe215032b",
+    "scientific_status": "computational_predictions",
+    "limitations": [
+      "Abstract-level evidence only",
+      "No measured ADMET or clinical outcomes",
+      "Predictions do not establish efficacy or safety"
+    ],
+    "candidate_metrics": [
+      {
+        "candidate_id": "CHEMBL352500",
+        "predicted_pic50": 8.065596024723446,
+        "uncertainty_half_width_pic50": 1.5105999590968642,
+        "max_training_tanimoto": 1.0,
+        "applicability_domain": "within_similarity_threshold",
+        "lipinski_violations": 0,
+        "dataset_membership": "training",
+        "abstain_from_qsar_prioritization": false,
+        "docking_score_kcal_mol": null,
+        "admet_model_predictions": null,
+        "experimental_pic50": 8.346787486224656,
+        "experimental_value_source": "ChEMBL IC50",
+        "prediction_source_type": "ml_prediction",
+        "calculated_descriptors": {
+          "molecular_weight": 244.725,
+          "logp": 3.835,
+          "tpsa": 38.91,
+          "hbd": 1,
+          "hba": 2,
+          "rotatable_bonds": 0,
+          "ring_count": 4,
+          "aromatic_rings": 2,
+          "formal_charge": 0
+        },
+        "heuristic_ranking_score": 8.066,
+        "reliability_warnings": [
+          "Compound is in model training data; prediction is not prospective validation"
+        ]
+      }
+    ]
+  },
+  "model_version": "CHEMBL220-v2-1affe215032b-morgan_descriptors-extra_trees",
+  "dataset_version": "CHEMBL220-IC50-direct-1affe215032b",
+  "human_review_status": "pending",
+  "limitations": [
+    "Abstract-level evidence only",
+    "No measured ADMET or clinical outcomes",
+    "Predictions do not establish efficacy or safety"
+  ],
+  "generated_at": "2026-12-01T20:12:47.769785+00:00"
+}

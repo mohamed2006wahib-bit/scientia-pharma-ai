@@ -1,0 +1,58 @@
+{
+  "target_id": "CHEMBL220",
+  "dataset_size": 648,
+  "train_count": 472,
+  "test_count": 176,
+  "unique_scaffolds": 267,
+  "split_strategy": "80/20 group shuffle by Bemis-Murcko scaffold; internal group validation",
+  "model": "random_forest",
+  "validation": {
+    "dummy": {
+      "mae": 1.3968530687176473,
+      "rmse": 1.6454057838729712,
+      "r2": -0.4736812301066762,
+      "spearman": null
+    },
+    "random_forest": {
+      "mae": 0.6482996220486543,
+      "rmse": 0.8807766229964352,
+      "r2": 0.5777311246333126,
+      "spearman": 0.7586200359152498
+    },
+    "extra_trees": {
+      "mae": 0.713981050075084,
+      "rmse": 1.0109803728026172,
+      "r2": 0.4436565729499803,
+      "spearman": 0.7153108059598878
+    }
+  },
+  "test": {
+    "mae": 0.9006674875026639,
+    "rmse": 1.2192042126749596,
+    "r2": 0.30945133595769436,
+    "spearman": 0.5483124142075011
+  },
+  "training_seconds": 3.39,
+  "parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": -1,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "units": "pIC50",
+  "seed": 42
+}
